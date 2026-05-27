@@ -1,4 +1,4 @@
 # tech-demo
 technology knowledge 
 <br>
-Author:- Kumar Vedansh Upadhyay
+Author:- Kumar Vedansh (python developer)
